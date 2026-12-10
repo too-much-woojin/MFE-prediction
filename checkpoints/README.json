@@ -1,0 +1,35 @@
+{
+ "conformer": {
+  "file": "checkpoints/conformer.h5",
+  "source_run": "cmp_uni_conformer_single_pad_s0",
+  "epoch": 122,
+  "selected_by": "validation R2",
+  "seq_len": 250,
+  "params": 976625,
+  "test_r2_all": 0.9634,
+  "test_mre": 0.0889,
+  "test_mae": 1.173
+ },
+ "conformer_inception": {
+  "file": "checkpoints/conformer_inception.h5",
+  "source_run": "cmp_uni_conformer_inception_pad_s0",
+  "epoch": 138,
+  "selected_by": "validation R2",
+  "seq_len": 250,
+  "params": 1049777,
+  "test_r2_all": 0.9729,
+  "test_mre": 0.0762,
+  "test_mae": 1.013
+ },
+ "bilstm_transformer": {
+  "file": "checkpoints/bilstm_transformer.h5",
+  "source_run": "cmp_uni_bilstm_transformer_s0",
+  "epoch": 141,
+  "selected_by": "validation R2",
+  "seq_len": 250,
+  "params": 853505,
+  "test_r2_all": 0.953,
+  "test_mre": 0.1005,
+  "test_mae": 1.354
+ }
+}

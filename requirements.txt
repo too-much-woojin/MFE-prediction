@@ -1,0 +1,5 @@
+tensorflow==2.15.*
+numpy<2
+pandas
+scipy
+nupack>=4.0      # labels only; see README for installation (not on PyPI)
